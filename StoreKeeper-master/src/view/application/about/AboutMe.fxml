@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="553.0" prefWidth="735.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="view.application.about.AboutMeController">
+   <children>
+      <VBox alignment="CENTER" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <HBox alignment="CENTER" prefHeight="517.0" prefWidth="735.0">
+               <children>
+                  <AnchorPane prefHeight="517.0" prefWidth="689.0">
+                     <children>
+                        <Label layoutX="197.0" layoutY="195.0" prefHeight="35.0" prefWidth="297.0" text="Eze Chinedu David">
+                           <font>
+                              <Font name="System Bold" size="29.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="198.0" layoutY="238.0" text="Aptech Computer Education, Ibadan Centre">
+                           <font>
+                              <Font size="15.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="212.0" layoutY="259.0" text="Department: ADSE, Student ID: 1409885" />
+                        <Label layoutX="177.0" layoutY="281.0" text="M@il me :">
+                           <font>
+                              <Font name="System Bold Italic" size="15.0" />
+                           </font></Label>
+                        <Label layoutX="175.0" layoutY="316.0" text="WhatsApp Number: ">
+                           <font>
+                              <Font name="System Bold Italic" size="15.0" />
+                           </font></Label>
+                        <Hyperlink layoutX="323.0" layoutY="280.0" text="davidchinedu310@gmail.com" />
+                        <Hyperlink layoutX="341.0" layoutY="303.0" />
+                        <ImageView fx:id="imgMyImg" fitHeight="162.0" fitWidth="153.0" layoutX="265.0" layoutY="23.0" pickOnBounds="true" smooth="false">
+                           <image>
+                              <Image url="@../../../../../../../../Pictures/Snapchat-533286278.jpg" />
+                           </image></ImageView>
+                        <Hyperlink layoutX="332.0" layoutY="315.0" text="+234 915 - 566 - 0116" />
+                     </children>
+                  </AnchorPane>
+               </children>
+            </HBox>
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
